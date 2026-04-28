@@ -1,0 +1,18 @@
+/* Minimal App defaults */
+#root {
+  width: 100%;
+}
+
+.App {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll 40s linear infinite;
+}
