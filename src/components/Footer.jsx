@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowUpRight, Globe, MessageSquare, Briefcase, Camera } from 'lucide-react';
 import { useAppGlobal } from '../context/ThemeLanguageContext';

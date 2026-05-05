@@ -18,7 +18,10 @@ export default defineConfig([
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
     rules: {
-      'no-unused-vars': ['warn', { varsIgnorePattern: '^React$' }]
+      'no-unused-vars': ['warn', { varsIgnorePattern: '^React$' }],
+      'react/react-in-jsx-scope': 'off',
+      'react/jsx-uses-react': 'off',
+      'react-refresh/only-export-components': 'off'
     }
   },
 ])
